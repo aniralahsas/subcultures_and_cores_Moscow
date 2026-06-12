@@ -1,0 +1,3070 @@
+{
+  "meta": {
+    "source": "Социологический опрос, май 2026",
+    "totalRespondents": 131,
+    "generated": "2026-05-18"
+  },
+  "districts": {
+    "ЦАО": {
+      "name": "ЦАО",
+      "lat": 55.7558,
+      "lng": 37.6173,
+      "aestheticsCount": 25,
+      "subculturesCount": 19,
+      "totalCount": 44
+    },
+    "ЗАО": {
+      "name": "ЗАО",
+      "lat": 55.725,
+      "lng": 37.416,
+      "aestheticsCount": 25,
+      "subculturesCount": 18,
+      "totalCount": 43
+    },
+    "ЮЗАО": {
+      "name": "ЮЗАО",
+      "lat": 55.65,
+      "lng": 37.55,
+      "aestheticsCount": 25,
+      "subculturesCount": 18,
+      "totalCount": 43
+    },
+    "ЮАО": {
+      "name": "ЮАО",
+      "lat": 55.61,
+      "lng": 37.68,
+      "aestheticsCount": 25,
+      "subculturesCount": 16,
+      "totalCount": 41
+    },
+    "ЮВАО": {
+      "name": "ЮВАО",
+      "lat": 55.7,
+      "lng": 37.78,
+      "aestheticsCount": 25,
+      "subculturesCount": 18,
+      "totalCount": 43
+    },
+    "ВАО": {
+      "name": "ВАО",
+      "lat": 55.78,
+      "lng": 37.82,
+      "aestheticsCount": 9,
+      "subculturesCount": 18,
+      "totalCount": 27
+    },
+    "СВАО": {
+      "name": "СВАО",
+      "lat": 55.85,
+      "lng": 37.65,
+      "aestheticsCount": 4,
+      "subculturesCount": 17,
+      "totalCount": 21
+    },
+    "САО": {
+      "name": "САО",
+      "lat": 55.84,
+      "lng": 37.52,
+      "aestheticsCount": 7,
+      "subculturesCount": 17,
+      "totalCount": 24
+    },
+    "СЗАО": {
+      "name": "СЗАО",
+      "lat": 55.82,
+      "lng": 37.43,
+      "aestheticsCount": 14,
+      "subculturesCount": 18,
+      "totalCount": 32
+    }
+  },
+  "items": [
+    {
+      "id": "ballet_core_aes",
+      "name": "Ballet core",
+      "category": "aesthetic",
+      "description": "Балетная эстетика: пачки, легинсы, грация и нежные пастельные тона.",
+      "weight": 6,
+      "districts": [
+        "ЗАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "barbie_aes",
+      "name": "Barbie",
+      "category": "aesthetic",
+      "description": "Яркий гламур в духе Barbie: розовый, блеск, игривость и поп-культура.",
+      "weight": 4,
+      "districts": [
+        "ЗАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "clean_girls_sub",
+      "name": "Clean girls",
+      "category": "subculture",
+      "description": "Минималистичный «чистый» образ: ухоженность, нейтральные тона.",
+      "weight": 3,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "clowncore_aes",
+      "name": "Clowncore",
+      "category": "aesthetic",
+      "description": "Клоунский и карнавальный стиль: яркие цвета, гротеск, ирония.",
+      "weight": 1,
+      "districts": [
+        "ЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "coquette_core_aes",
+      "name": "Coquette core",
+      "category": "aesthetic",
+      "description": "Романтичный кокетливый стиль: банты, кружева, розовые и кремовые оттенки.",
+      "weight": 11,
+      "districts": [
+        "ЗАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "cottage_core_aes",
+      "name": "Cottage core",
+      "category": "aesthetic",
+      "description": "Деревенская идиллия: пикники, цветы, вязаные вещи и уютный рустик.",
+      "weight": 10,
+      "districts": [
+        "ЗАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "cowboycore_aes",
+      "name": "Cowboycore",
+      "category": "aesthetic",
+      "description": "Ковбойская эстетика: джинсы, ковбойские сапоги, кожа и прерии.",
+      "weight": 3,
+      "districts": [
+        "ЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "dark_academia_aes",
+      "name": "Dark academia",
+      "category": "aesthetic",
+      "description": "Интеллектуальная эстетика в духе кампусов и классики: тёмные тона, винтаж, книги, готика.",
+      "weight": 14,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "fairycore_aes",
+      "name": "Fairycore",
+      "category": "aesthetic",
+      "description": "Фееричная эстетика: крылья, цветы, лес и волшебство.",
+      "weight": 3,
+      "districts": [
+        "ЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "fisherman_core_aes",
+      "name": "Fisherman core",
+      "category": "aesthetic",
+      "description": "Морской и рыбацкий стиль: свитеры, канаты, природные текстуры.",
+      "weight": 4,
+      "districts": [
+        "ЗАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "hopedream_core_aes",
+      "name": "Hope/dream core",
+      "category": "aesthetic",
+      "description": "Светлая мечтательная эстетика: пастель, облака, мягкий свет и ощущение надежды.",
+      "weight": 2,
+      "districts": [
+        "ЗАО",
+        "САО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "indie_kidkidcore_aes",
+      "name": "Indie kid/kidcore",
+      "category": "aesthetic",
+      "description": "Инди и kidcore: яркие принты, ностальгия по 2000-м, игривый микс.",
+      "weight": 3,
+      "districts": [
+        "ЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "indie_sleaze_aes",
+      "name": "Indie sleaze",
+      "category": "aesthetic",
+      "description": "Грязный гламур indie sleaze: вечеринки, блёстки, контрастный макияж.",
+      "weight": 3,
+      "districts": [
+        "ЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "mediaevalcastle_core_aes",
+      "name": "Mediaeval/Castle core",
+      "category": "aesthetic",
+      "description": "Средневековые и замковые мотивы: платья, металл, готические силуэты.",
+      "weight": 7,
+      "districts": [
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "mermaid_core_aes",
+      "name": "Mermaid core",
+      "category": "aesthetic",
+      "description": "Морская фантазия: перламутр, бирюза, переливы и романтика океана.",
+      "weight": 0,
+      "districts": [
+        "ЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "model_off_duty_минимализм_90-х_aes",
+      "name": "Model off duty (минимализм 90-х)",
+      "category": "aesthetic",
+      "description": "Минималистичный off-duty look моделей 90-х: базовые вещи, нейтральная палитра.",
+      "weight": 13,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "nostalgia_core_aes",
+      "name": "Nostalgia core",
+      "category": "aesthetic",
+      "description": "Эстетика ностальгии: винтаж, старые фото, тёплые воспоминания.",
+      "weight": 7,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "office_core_aes",
+      "name": "Office core",
+      "category": "aesthetic",
+      "description": "Офисная эстетика: строгие костюмы, рубашки, лаконичный деловой гардероб.",
+      "weight": 35,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "slavic_core_aes",
+      "name": "Slavic core",
+      "category": "aesthetic",
+      "description": "Эстетика, вдохновлённая славянским фольклором, деревенским бытом, вышивкой и природой средней полосы.",
+      "weight": 22,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "tennis_core_aes",
+      "name": "Tennis core",
+      "category": "aesthetic",
+      "description": "Спортивно-элегантный стиль тенниса: поло, юбки, белый и неоновый акцент.",
+      "weight": 3,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "tradwife_core_aes",
+      "name": "Tradwife core",
+      "category": "aesthetic",
+      "description": "Традиционный домашний образ: фартуки, выпечка, «домашняя» женственность.",
+      "weight": 3,
+      "districts": [
+        "ЗАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "underconcumption_core_aes",
+      "name": "Underconcumption core",
+      "category": "aesthetic",
+      "description": "Осознанное потребление: минимум вещей, second-hand, практичность.",
+      "weight": 3,
+      "districts": [
+        "ЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "y2k_aes",
+      "name": "Y2K",
+      "category": "aesthetic",
+      "description": "Ностальгия по 2000-м: блёстки, низкая посадка, металлик и цифровая эстетика.",
+      "weight": 18,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "альтушки_sub",
+      "name": "Альтушки",
+      "category": "subculture",
+      "description": "Альтернативные девушки: тёмный макияж, цепи, эстетика TikTok-alt.",
+      "weight": 0,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "анимешники_sub",
+      "name": "Анимешники",
+      "category": "subculture",
+      "description": "Поклонники аниме и японской поп-культуры, узнаваемый визуальный код.",
+      "weight": 2,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "блогеры_sub",
+      "name": "Блогеры",
+      "category": "subculture",
+      "description": "Контент-мейкеры, визуальный бренд и соцсети как идентичность.",
+      "weight": 0,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "бохо_aes",
+      "name": "Бохо",
+      "category": "aesthetic",
+      "description": "Свободный эклектичный стиль: этнические мотивы, многослойность, натуральные ткани и украшения.",
+      "weight": 10,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "ваби_саби_aes",
+      "name": "Ваби саби",
+      "category": "aesthetic",
+      "description": "Японская эстетика неидеальности и естественности: приглушённые тона, простота, внимание к деталям.",
+      "weight": 5,
+      "districts": [
+        "ЗАО",
+        "САО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "геймеры_sub",
+      "name": "Геймеры",
+      "category": "subculture",
+      "description": "Игровое сообщество: киберспорт, стримы, мерч игр.",
+      "weight": 1,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "гики_sub",
+      "name": "Гики",
+      "category": "subculture",
+      "description": "Увлечённые технологиями, игры, комиксы, фанатские сообщества.",
+      "weight": 4,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "квадроберыфурри_sub",
+      "name": "Квадроберы/Фурри",
+      "category": "subculture",
+      "description": "Квадробика или фурри-сообщество, костюмы и ролевая идентичность.",
+      "weight": 0,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "косплееры_sub",
+      "name": "Косплееры",
+      "category": "subculture",
+      "description": "Костюмированные перевоплощения персонажей из игр и аниме.",
+      "weight": 1,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "нефоры_sub",
+      "name": "Нефоры",
+      "category": "subculture",
+      "description": "Альтернативная неформальная молодёжь, чёрная одежда, контраст массовому.",
+      "weight": 3,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "нишевая_эстетика_aes",
+      "name": "Нишевая эстетика",
+      "category": "aesthetic",
+      "description": "Узкоспециализированные интернет-эстетики вне мейнстрима.",
+      "weight": 25,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "нормисы_sub",
+      "name": "Нормисы",
+      "category": "subculture",
+      "description": "«Нормальные» подростки без яркой субкультурной идентичности, массовый стиль.",
+      "weight": 2,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "оффники_sub",
+      "name": "Оффники",
+      "category": "subculture",
+      "description": "Околофутбольные группы, спортивная одежда, агрессивный уличный стиль.",
+      "weight": 1,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "панкиэмо_sub",
+      "name": "Панки/эмо",
+      "category": "subculture",
+      "description": "Панк и эмо: яркие волосы, контраст, музыкальная идентичность.",
+      "weight": 1,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "скейтеры_sub",
+      "name": "Скейтеры",
+      "category": "subculture",
+      "description": "Скейт-сообщество: доски, уличная мода, парки и площадки.",
+      "weight": 2,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "спортивные_фанаты_sub",
+      "name": "Спортивные фанаты",
+      "category": "subculture",
+      "description": "Фанаты спортивных клубов, атрибутика и коллективные ритуалы.",
+      "weight": 1,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "стиляги_sub",
+      "name": "Стиляги",
+      "category": "subculture",
+      "description": "Модники, внимание к брендам и трендам уличной моды.",
+      "weight": 3,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "тусовщики_sub",
+      "name": "Тусовщики",
+      "category": "subculture",
+      "description": "Ночная тусовочная молодёжь, клубы и вечеринки.",
+      "weight": 2,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "усачи_sub",
+      "name": "Усачи",
+      "category": "subculture",
+      "description": "Усачи — молодёжная субкультура с характерным стилем и жаргоном.",
+      "weight": 4,
+      "districts": [
+        "ЦАО"
+      ]
+    },
+    {
+      "id": "усачи_с_кг_sub",
+      "name": "Усачи с КГ",
+      "category": "subculture",
+      "description": "Субкультура «Усачи с КГ» по данным опроса московской молодёжи.",
+      "weight": 0,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    },
+    {
+      "id": "хиппи_sub",
+      "name": "Хиппи",
+      "category": "subculture",
+      "description": "Мир, природа, этника, фестивали и антиконформизм.",
+      "weight": 1,
+      "districts": [
+        "ВАО",
+        "ЗАО",
+        "САО",
+        "СВАО",
+        "СЗАО",
+        "ЦАО",
+        "ЮАО",
+        "ЮВАО",
+        "ЮЗАО"
+      ]
+    }
+  ],
+  "markers": [
+    {
+      "itemId": "косплееры_sub",
+      "district": "ЦАО",
+      "localWeight": 67,
+      "lat": 55.7678,
+      "lng": 37.6173
+    },
+    {
+      "itemId": "clean_girls_sub",
+      "district": "ЦАО",
+      "localWeight": 60,
+      "lat": 55.771637143070095,
+      "lng": 37.61957703741237
+    },
+    {
+      "itemId": "геймеры_sub",
+      "district": "ЦАО",
+      "localWeight": 64,
+      "lat": 55.77498985947229,
+      "lng": 37.62293465113683
+    },
+    {
+      "itemId": "оффники_sub",
+      "district": "ЦАО",
+      "localWeight": 67,
+      "lat": 55.766715583944254,
+      "lng": 37.622284980156024
+    },
+    {
+      "itemId": "тусовщики_sub",
+      "district": "ЦАО",
+      "localWeight": 46,
+      "lat": 55.7692600565253,
+      "lng": 37.62595025307929
+    },
+    {
+      "itemId": "панкиэмо_sub",
+      "district": "ЦАО",
+      "localWeight": 67,
+      "lat": 55.77091499148709,
+      "lng": 37.63039721467891
+    },
+    {
+      "itemId": "анимешники_sub",
+      "district": "ЦАО",
+      "localWeight": 72,
+      "lat": 55.763658328807345,
+      "lng": 37.62636899489225
+    },
+    {
+      "itemId": "спортивные_фанаты_sub",
+      "district": "ЦАО",
+      "localWeight": 56,
+      "lat": 55.76445025307929,
+      "lng": 37.6307600565253
+    },
+    {
+      "itemId": "нефоры_sub",
+      "district": "ЦАО",
+      "localWeight": 74,
+      "lat": 55.76410830026004,
+      "lng": 37.63549263990709
+    },
+    {
+      "itemId": "блогеры_sub",
+      "district": "ЦАО",
+      "localWeight": 59,
+      "lat": 55.759180790682095,
+      "lng": 37.628813915683374
+    },
+    {
+      "itemId": "хиппи_sub",
+      "district": "ЦАО",
+      "localWeight": 65,
+      "lat": 55.75807703741237,
+      "lng": 37.633137143070094
+    },
+    {
+      "itemId": "скейтеры_sub",
+      "district": "ЦАО",
+      "localWeight": 62,
+      "lat": 55.7558,
+      "lng": 37.6373
+    },
+    {
+      "itemId": "альтушки_sub",
+      "district": "ЦАО",
+      "localWeight": 66,
+      "lat": 55.754092221940724,
+      "lng": 37.62917785730257
+    },
+    {
+      "itemId": "стиляги_sub",
+      "district": "ЦАО",
+      "localWeight": 49,
+      "lat": 55.751292279090535,
+      "lng": 37.63265188757783
+    },
+    {
+      "itemId": "гики_sub",
+      "district": "ЦАО",
+      "localWeight": 40,
+      "lat": 55.74749169973996,
+      "lng": 37.63549263990709
+    },
+    {
+      "itemId": "квадроберыфурри_sub",
+      "district": "ЦАО",
+      "localWeight": 69,
+      "lat": 55.74931231019053,
+      "lng": 37.62739504239397
+    },
+    {
+      "itemId": "нормисы_sub",
+      "district": "ЦАО",
+      "localWeight": 64,
+      "lat": 55.745322228256875,
+      "lng": 37.62939199318967
+    },
+    {
+      "itemId": "бохо_aes",
+      "district": "ЦАО",
+      "localWeight": 19,
+      "lat": 55.74068500851291,
+      "lng": 37.63039721467891
+    },
+    {
+      "itemId": "coquette_core_aes",
+      "district": "ЦАО",
+      "localWeight": 29,
+      "lat": 55.74570495760603,
+      "lng": 37.62378768980947
+    },
+    {
+      "itemId": "hopedream_core_aes",
+      "district": "ЦАО",
+      "localWeight": 5,
+      "lat": 55.74124588807433,
+      "lng": 37.62394664020803
+    },
+    {
+      "itemId": "office_core_aes",
+      "district": "ЦАО",
+      "localWeight": 55,
+      "lat": 55.73661014052771,
+      "lng": 37.62293465113683
+    },
+    {
+      "itemId": "indie_kidkidcore_aes",
+      "district": "ЦАО",
+      "localWeight": 13,
+      "lat": 55.74392214269743,
+      "lng": 37.61900777805928
+    },
+    {
+      "itemId": "косплееры_sub",
+      "district": "ЮЗАО",
+      "localWeight": 10,
+      "lat": 55.662,
+      "lng": 37.55
+    },
+    {
+      "itemId": "clean_girls_sub",
+      "district": "ЮЗАО",
+      "localWeight": 9,
+      "lat": 55.6658294938892,
+      "lng": 37.55232961868376
+    },
+    {
+      "itemId": "геймеры_sub",
+      "district": "ЮЗАО",
+      "localWeight": 9,
+      "lat": 55.669152011998165,
+      "lng": 37.5557619819873
+    },
+    {
+      "itemId": "оффники_sub",
+      "district": "ЮЗАО",
+      "localWeight": 10,
+      "lat": 55.66086537884992,
+      "lng": 37.55509348038651
+    },
+    {
+      "itemId": "тусовщики_sub",
+      "district": "ЮЗАО",
+      "localWeight": 5,
+      "lat": 55.663343965086234,
+      "lng": 37.55882828385232
+    },
+    {
+      "itemId": "панкиэмо_sub",
+      "district": "ЮЗАО",
+      "localWeight": 10,
+      "lat": 55.66489544365488,
+      "lng": 37.563346376224445
+    },
+    {
+      "itemId": "анимешники_sub",
+      "district": "ЮЗАО",
+      "localWeight": 10,
+      "lat": 55.6576760762587,
+      "lng": 37.55922376567734
+    },
+    {
+      "itemId": "нефоры_sub",
+      "district": "ЮЗАО",
+      "localWeight": 9,
+      "lat": 55.65833504544781,
+      "lng": 37.56365748942459
+    },
+    {
+      "itemId": "блогеры_sub",
+      "district": "ЮЗАО",
+      "localWeight": 9,
+      "lat": 55.6578220944098,
+      "lng": 37.56840692367138
+    },
+    {
+      "itemId": "хиппи_sub",
+      "district": "ЮЗАО",
+      "localWeight": 10,
+      "lat": 55.6530352005887,
+      "lng": 37.561609804364686
+    },
+    {
+      "itemId": "скейтеры_sub",
+      "district": "ЮЗАО",
+      "localWeight": 9,
+      "lat": 55.651749939334046,
+      "lng": 37.565904015603834
+    },
+    {
+      "itemId": "альтушки_sub",
+      "district": "ЮЗАО",
+      "localWeight": 10,
+      "lat": 55.649269559538844,
+      "lng": 37.5699866569674
+    },
+    {
+      "itemId": "гики_sub",
+      "district": "ЮЗАО",
+      "localWeight": 4,
+      "lat": 55.64782035778825,
+      "lng": 37.56180038812195
+    },
+    {
+      "itemId": "квадроберыфурри_sub",
+      "district": "ЮЗАО",
+      "localWeight": 10,
+      "lat": 55.644833913523655,
+      "lng": 37.56514303637052
+    },
+    {
+      "itemId": "нормисы_sub",
+      "district": "ЮЗАО",
+      "localWeight": 9,
+      "lat": 55.640855153533906,
+      "lng": 37.56778684297765
+    },
+    {
+      "itemId": "coquette_core_aes",
+      "district": "ЮЗАО",
+      "localWeight": 4,
+      "lat": 55.643017693013306,
+      "lng": 37.55975947688882
+    },
+    {
+      "itemId": "office_core_aes",
+      "district": "ЮЗАО",
+      "localWeight": 10,
+      "lat": 55.638894812876465,
+      "lng": 37.56151845558013
+    },
+    {
+      "itemId": "ballet_core_aes",
+      "district": "ЦАО",
+      "localWeight": 17,
+      "lat": 55.7398,
+      "lng": 37.6173
+    },
+    {
+      "itemId": "ballet_core_aes",
+      "district": "ЮЗАО",
+      "localWeight": 4,
+      "lat": 55.63417007023141,
+      "lng": 37.56222347428196
+    },
+    {
+      "itemId": "dark_academia_aes",
+      "district": "ЦАО",
+      "localWeight": 35,
+      "lat": 55.736003571162385,
+      "lng": 37.61445370323453
+    },
+    {
+      "itemId": "нишевая_эстетика_aes",
+      "district": "ЦАО",
+      "localWeight": 44,
+      "lat": 55.74428608431663,
+      "lng": 37.613919209317906
+    },
+    {
+      "itemId": "slavic_core_aes",
+      "district": "ЦАО",
+      "localWeight": 38,
+      "lat": 55.74124588807433,
+      "lng": 37.61065335979197
+    },
+    {
+      "itemId": "y2k_aes",
+      "district": "ЦАО",
+      "localWeight": 51,
+      "lat": 55.73897492934338,
+      "lng": 37.60648718365089
+    },
+    {
+      "itemId": "усачи_с_кг_sub",
+      "district": "ЦАО",
+      "localWeight": 24,
+      "lat": 55.74673100510775,
+      "lng": 37.609441671192656
+    },
+    {
+      "itemId": "nostalgia_core_aes",
+      "district": "ЦАО",
+      "localWeight": 10,
+      "lat": 55.745322228256875,
+      "lng": 37.60520800681033
+    },
+    {
+      "itemId": "cottage_core_aes",
+      "district": "ЦАО",
+      "localWeight": 18,
+      "lat": 55.74498718365089,
+      "lng": 37.60047492934338
+    },
+    {
+      "itemId": "fairycore_aes",
+      "district": "ЦАО",
+      "localWeight": 4,
+      "lat": 55.75081501984398,
+      "lng": 37.60638441605575
+    },
+    {
+      "itemId": "model_off_duty_минимализм_90-х_aes",
+      "district": "ЦАО",
+      "localWeight": 21,
+      "lat": 55.751292279090535,
+      "lng": 37.60194811242217
+    },
+    {
+      "itemId": "model_off_duty_минимализм_90-х_aes",
+      "district": "ЮЗАО",
+      "localWeight": 8,
+      "lat": 55.63953540710227,
+      "lng": 37.55587301417373
+    },
+    {
+      "itemId": "cottage_core_aes",
+      "district": "ЮЗАО",
+      "localWeight": 3,
+      "lat": 55.63505574226028,
+      "lng": 37.55571569423682
+    },
+    {
+      "itemId": "slavic_core_aes",
+      "district": "ЮЗАО",
+      "localWeight": 9,
+      "lat": 55.63047848244888,
+      "lng": 37.55434860351163
+    },
+    {
+      "itemId": "y2k_aes",
+      "district": "ЮЗАО",
+      "localWeight": 10,
+      "lat": 55.638032012596035,
+      "lng": 37.55087594377593
+    },
+    {
+      "itemId": "coquette_core_aes",
+      "district": "ЗАО",
+      "localWeight": 3,
+      "lat": 55.737,
+      "lng": 37.416
+    },
+    {
+      "itemId": "dark_academia_aes",
+      "district": "ЗАО",
+      "localWeight": 5,
+      "lat": 55.7408294938892,
+      "lng": 37.41832961868376
+    },
+    {
+      "itemId": "office_core_aes",
+      "district": "ЗАО",
+      "localWeight": 6,
+      "lat": 55.74415201199817,
+      "lng": 37.4217619819873
+    },
+    {
+      "itemId": "ballet_core_aes",
+      "district": "ЗАО",
+      "localWeight": 2,
+      "lat": 55.73586537884992,
+      "lng": 37.42109348038651
+    },
+    {
+      "itemId": "y2k_aes",
+      "district": "ЗАО",
+      "localWeight": 4,
+      "lat": 55.73834396508624,
+      "lng": 37.42482828385232
+    },
+    {
+      "itemId": "бохо_aes",
+      "district": "ЗАО",
+      "localWeight": 2,
+      "lat": 55.73989544365488,
+      "lng": 37.429346376224444
+    },
+    {
+      "itemId": "indie_sleaze_aes",
+      "district": "ЦАО",
+      "localWeight": 13,
+      "lat": 55.75295370323453,
+      "lng": 37.597503571162385
+    },
+    {
+      "itemId": "barbie_aes",
+      "district": "ЦАО",
+      "localWeight": 18,
+      "lat": 55.7558,
+      "lng": 37.6053
+    },
+    {
+      "itemId": "косплееры_sub",
+      "district": "САО",
+      "localWeight": 5,
+      "lat": 55.852000000000004,
+      "lng": 37.52
+    },
+    {
+      "itemId": "clean_girls_sub",
+      "district": "САО",
+      "localWeight": 4,
+      "lat": 55.855454813220625,
+      "lng": 37.52414110472164
+    },
+    {
+      "itemId": "геймеры_sub",
+      "district": "САО",
+      "localWeight": 4,
+      "lat": 55.857320508075695,
+      "lng": 37.53
+    },
+    {
+      "itemId": "оффники_sub",
+      "district": "САО",
+      "localWeight": 4,
+      "lat": 55.848485281374245,
+      "lng": 37.528485281374245
+    },
+    {
+      "itemId": "тусовщики_sub",
+      "district": "САО",
+      "localWeight": 2,
+      "lat": 55.848000000000006,
+      "lng": 37.53385640646055
+    },
+    {
+      "itemId": "панкиэмо_sub",
+      "district": "САО",
+      "localWeight": 4,
+      "lat": 55.84517638090205,
+      "lng": 37.53931851652578
+    },
+    {
+      "itemId": "анимешники_sub",
+      "district": "САО",
+      "localWeight": 5,
+      "lat": 55.84,
+      "lng": 37.532000000000004
+    },
+    {
+      "itemId": "спортивные_фанаты_sub",
+      "district": "САО",
+      "localWeight": 4,
+      "lat": 55.83585889527836,
+      "lng": 37.535454813220625
+    },
+    {
+      "itemId": "нефоры_sub",
+      "district": "САО",
+      "localWeight": 5,
+      "lat": 55.830000000000005,
+      "lng": 37.537320508075695
+    },
+    {
+      "itemId": "блогеры_sub",
+      "district": "САО",
+      "localWeight": 4,
+      "lat": 55.83151471862576,
+      "lng": 37.528485281374245
+    },
+    {
+      "itemId": "хиппи_sub",
+      "district": "САО",
+      "localWeight": 4,
+      "lat": 55.826143593539456,
+      "lng": 37.528000000000006
+    },
+    {
+      "itemId": "скейтеры_sub",
+      "district": "САО",
+      "localWeight": 4,
+      "lat": 55.820681483474225,
+      "lng": 37.52517638090205
+    },
+    {
+      "itemId": "альтушки_sub",
+      "district": "САО",
+      "localWeight": 5,
+      "lat": 55.828,
+      "lng": 37.52
+    },
+    {
+      "itemId": "стиляги_sub",
+      "district": "САО",
+      "localWeight": 2,
+      "lat": 55.82454518677938,
+      "lng": 37.51585889527836
+    },
+    {
+      "itemId": "гики_sub",
+      "district": "САО",
+      "localWeight": 3,
+      "lat": 55.82267949192431,
+      "lng": 37.510000000000005
+    },
+    {
+      "itemId": "квадроберыфурри_sub",
+      "district": "САО",
+      "localWeight": 5,
+      "lat": 55.83151471862576,
+      "lng": 37.51151471862576
+    },
+    {
+      "itemId": "нормисы_sub",
+      "district": "САО",
+      "localWeight": 4,
+      "lat": 55.832,
+      "lng": 37.506143593539456
+    },
+    {
+      "itemId": "mediaevalcastle_core_aes",
+      "district": "ЦАО",
+      "localWeight": 9,
+      "lat": 55.75807703741237,
+      "lng": 37.601462856929906
+    },
+    {
+      "itemId": "mediaevalcastle_core_aes",
+      "district": "САО",
+      "localWeight": 1,
+      "lat": 55.83482361909795,
+      "lng": 37.500681483474224
+    },
+    {
+      "itemId": "y2k_aes",
+      "district": "САО",
+      "localWeight": 1,
+      "lat": 55.84,
+      "lng": 37.508
+    },
+    {
+      "itemId": "hopedream_core_aes",
+      "district": "САО",
+      "localWeight": 1,
+      "lat": 55.84414110472164,
+      "lng": 37.50454518677938
+    },
+    {
+      "itemId": "dark_academia_aes",
+      "district": "САО",
+      "localWeight": 1,
+      "lat": 55.85,
+      "lng": 37.50267949192431
+    },
+    {
+      "itemId": "slavic_core_aes",
+      "district": "САО",
+      "localWeight": 1,
+      "lat": 55.848485281374245,
+      "lng": 37.51151471862576
+    },
+    {
+      "itemId": "ваби_саби_aes",
+      "district": "ЦАО",
+      "localWeight": 7,
+      "lat": 55.76143465113683,
+      "lng": 37.59811014052771
+    },
+    {
+      "itemId": "ваби_саби_aes",
+      "district": "САО",
+      "localWeight": 1,
+      "lat": 55.85385640646055,
+      "lng": 37.512
+    },
+    {
+      "itemId": "косплееры_sub",
+      "district": "ЗАО",
+      "localWeight": 10,
+      "lat": 55.732676076258706,
+      "lng": 37.42522376567734
+    },
+    {
+      "itemId": "clean_girls_sub",
+      "district": "ЗАО",
+      "localWeight": 9,
+      "lat": 55.73333504544781,
+      "lng": 37.42965748942459
+    },
+    {
+      "itemId": "оффники_sub",
+      "district": "ЗАО",
+      "localWeight": 9,
+      "lat": 55.732822094409805,
+      "lng": 37.43440692367138
+    },
+    {
+      "itemId": "панкиэмо_sub",
+      "district": "ЗАО",
+      "localWeight": 10,
+      "lat": 55.7280352005887,
+      "lng": 37.427609804364685
+    },
+    {
+      "itemId": "анимешники_sub",
+      "district": "ЗАО",
+      "localWeight": 10,
+      "lat": 55.72674993933405,
+      "lng": 37.431904015603834
+    },
+    {
+      "itemId": "нефоры_sub",
+      "district": "ЗАО",
+      "localWeight": 10,
+      "lat": 55.72426955953885,
+      "lng": 37.4359866569674
+    },
+    {
+      "itemId": "блогеры_sub",
+      "district": "ЗАО",
+      "localWeight": 8,
+      "lat": 55.72282035778825,
+      "lng": 37.42780038812195
+    },
+    {
+      "itemId": "хиппи_sub",
+      "district": "ЗАО",
+      "localWeight": 10,
+      "lat": 55.71983391352366,
+      "lng": 37.43114303637052
+    },
+    {
+      "itemId": "скейтеры_sub",
+      "district": "ЗАО",
+      "localWeight": 10,
+      "lat": 55.71585515353391,
+      "lng": 37.433786842977646
+    },
+    {
+      "itemId": "альтушки_sub",
+      "district": "ЗАО",
+      "localWeight": 10,
+      "lat": 55.71801769301331,
+      "lng": 37.42575947688882
+    },
+    {
+      "itemId": "геймеры_sub",
+      "district": "ЗАО",
+      "localWeight": 10,
+      "lat": 55.71389481287647,
+      "lng": 37.42751845558013
+    },
+    {
+      "itemId": "квадроберыфурри_sub",
+      "district": "ЗАО",
+      "localWeight": 10,
+      "lat": 55.709170070231416,
+      "lng": 37.42822347428196
+    },
+    {
+      "itemId": "спортивные_фанаты_sub",
+      "district": "ЗАО",
+      "localWeight": 7,
+      "lat": 55.714535407102275,
+      "lng": 37.42187301417373
+    },
+    {
+      "itemId": "tennis_core_aes",
+      "district": "ЦАО",
+      "localWeight": 14,
+      "lat": 55.760784980156025,
+      "lng": 37.60638441605575
+    },
+    {
+      "itemId": "tennis_core_aes",
+      "district": "ЗАО",
+      "localWeight": 2,
+      "lat": 55.71005574226028,
+      "lng": 37.421715694236816
+    },
+    {
+      "itemId": "tennis_core_aes",
+      "district": "ЮЗАО",
+      "localWeight": 6,
+      "lat": 55.63404268346138,
+      "lng": 37.548832074965425
+    },
+    {
+      "itemId": "nostalgia_core_aes",
+      "district": "ЗАО",
+      "localWeight": 3,
+      "lat": 55.70547848244888,
+      "lng": 37.42034860351163
+    },
+    {
+      "itemId": "nostalgia_core_aes",
+      "district": "ЮЗАО",
+      "localWeight": 4,
+      "lat": 55.63047848244888,
+      "lng": 37.54565139648837
+    },
+    {
+      "itemId": "dark_academia_aes",
+      "district": "ЮЗАО",
+      "localWeight": 7,
+      "lat": 55.63879180669521,
+      "lng": 37.54571322932238
+    },
+    {
+      "itemId": "нишевая_эстетика_aes",
+      "district": "ЗАО",
+      "localWeight": 3,
+      "lat": 55.71303201259604,
+      "lng": 37.41687594377593
+    },
+    {
+      "itemId": "нишевая_эстетика_aes",
+      "district": "ЮЗАО",
+      "localWeight": 7,
+      "lat": 55.636047209469695,
+      "lng": 37.54216931443502
+    },
+    {
+      "itemId": "indie_kidkidcore_aes",
+      "district": "ЗАО",
+      "localWeight": 2,
+      "lat": 55.709042683461384,
+      "lng": 37.414832074965425
+    },
+    {
+      "itemId": "indie_kidkidcore_aes",
+      "district": "ЮЗАО",
+      "localWeight": 4,
+      "lat": 55.63417007023141,
+      "lng": 37.53777652571804
+    },
+    {
+      "itemId": "спортивные_фанаты_sub",
+      "district": "ЮЗАО",
+      "localWeight": 8,
+      "lat": 55.64167110965735,
+      "lng": 37.5413611583149
+    },
+    {
+      "itemId": "бохо_aes",
+      "district": "ЮЗАО",
+      "localWeight": 4,
+      "lat": 55.640690257351075,
+      "lng": 37.53698736414823
+    },
+    {
+      "itemId": "coquette_core_aes",
+      "district": "ЮВАО",
+      "localWeight": 3,
+      "lat": 55.712,
+      "lng": 37.78
+    },
+    {
+      "itemId": "office_core_aes",
+      "district": "ЮВАО",
+      "localWeight": 4,
+      "lat": 55.7158294938892,
+      "lng": 37.78232961868376
+    },
+    {
+      "itemId": "ballet_core_aes",
+      "district": "ЮВАО",
+      "localWeight": 3,
+      "lat": 55.71915201199817,
+      "lng": 37.78576198198731
+    },
+    {
+      "itemId": "cottage_core_aes",
+      "district": "ЮВАО",
+      "localWeight": 2,
+      "lat": 55.710865378849924,
+      "lng": 37.785093480386514
+    },
+    {
+      "itemId": "нишевая_эстетика_aes",
+      "district": "ЮВАО",
+      "localWeight": 4,
+      "lat": 55.71334396508624,
+      "lng": 37.788828283852325
+    },
+    {
+      "itemId": "slavic_core_aes",
+      "district": "ЮВАО",
+      "localWeight": 3,
+      "lat": 55.71489544365488,
+      "lng": 37.79334637622445
+    },
+    {
+      "itemId": "y2k_aes",
+      "district": "ЮВАО",
+      "localWeight": 4,
+      "lat": 55.70767607625871,
+      "lng": 37.78922376567734
+    },
+    {
+      "itemId": "стиляги_sub",
+      "district": "ЮЗАО",
+      "localWeight": 5,
+      "lat": 55.640855153533906,
+      "lng": 37.53221315702235
+    },
+    {
+      "itemId": "mediaevalcastle_core_aes",
+      "district": "ЮЗАО",
+      "localWeight": 3,
+      "lat": 55.64612543514274,
+      "lng": 37.53864272272211
+    },
+    {
+      "itemId": "tradwife_core_aes",
+      "district": "ЦАО",
+      "localWeight": 6,
+      "lat": 55.76445025307929,
+      "lng": 37.6038399434747
+    },
+    {
+      "itemId": "tradwife_core_aes",
+      "district": "ЮЗАО",
+      "localWeight": 4,
+      "lat": 55.64709381038433,
+      "lng": 37.534266149170726
+    },
+    {
+      "itemId": "cowboycore_aes",
+      "district": "ЦАО",
+      "localWeight": 6,
+      "lat": 55.76889721467891,
+      "lng": 37.60218500851291
+    },
+    {
+      "itemId": "cowboycore_aes",
+      "district": "ЮЗАО",
+      "localWeight": 4,
+      "lat": 55.649269559538844,
+      "lng": 37.53001334303259
+    },
+    {
+      "itemId": "barbie_aes",
+      "district": "ЮЗАО",
+      "localWeight": 5,
+      "lat": 55.651312454500534,
+      "lng": 37.53807198829712
+    },
+    {
+      "itemId": "underconcumption_core_aes",
+      "district": "ЦАО",
+      "localWeight": 5,
+      "lat": 55.764868994892254,
+      "lng": 37.609441671192656
+    },
+    {
+      "itemId": "косплееры_sub",
+      "district": "СВАО",
+      "localWeight": 4,
+      "lat": 55.862,
+      "lng": 37.65
+    },
+    {
+      "itemId": "clean_girls_sub",
+      "district": "СВАО",
+      "localWeight": 3,
+      "lat": 55.86528916489258,
+      "lng": 37.65471608279057
+    },
+    {
+      "itemId": "анимешники_sub",
+      "district": "СВАО",
+      "localWeight": 4,
+      "lat": 55.86652477548632,
+      "lng": 37.66126640116127
+    },
+    {
+      "itemId": "нефоры_sub",
+      "district": "СВАО",
+      "localWeight": 4,
+      "lat": 55.857481877622305,
+      "lng": 37.659381977789614
+    },
+    {
+      "itemId": "альтушки_sub",
+      "district": "СВАО",
+      "localWeight": 4,
+      "lat": 55.855845456389865,
+      "lng": 37.66489397997831
+    },
+    {
+      "itemId": "квадроберыфурри_sub",
+      "district": "СВАО",
+      "localWeight": 4,
+      "lat": 55.85149460187173,
+      "lng": 37.669944075943626
+    },
+    {
+      "itemId": "нормисы_sub",
+      "district": "СВАО",
+      "localWeight": 3,
+      "lat": 55.847329748792525,
+      "lng": 37.66169913494618
+    },
+    {
+      "itemId": "усачи_sub",
+      "district": "ЦАО",
+      "localWeight": 4,
+      "lat": 55.7692600565253,
+      "lng": 37.60864974692071
+    },
+    {
+      "itemId": "slavic_core_aes",
+      "district": "СЗАО",
+      "localWeight": 4,
+      "lat": 55.832,
+      "lng": 37.43
+    },
+    {
+      "itemId": "office_core_aes",
+      "district": "СЗАО",
+      "localWeight": 4,
+      "lat": 55.83569256448645,
+      "lng": 37.43312144515226
+    },
+    {
+      "itemId": "ballet_core_aes",
+      "district": "СЗАО",
+      "localWeight": 3,
+      "lat": 55.83847759065023,
+      "lng": 37.4376536686473
+    },
+    {
+      "itemId": "косплееры_sub",
+      "district": "ЮВАО",
+      "localWeight": 5,
+      "lat": 55.70833504544781,
+      "lng": 37.7936574894246
+    },
+    {
+      "itemId": "косплееры_sub",
+      "district": "ВАО",
+      "localWeight": 2,
+      "lat": 55.792,
+      "lng": 37.82
+    },
+    {
+      "itemId": "clean_girls_sub",
+      "district": "ЮВАО",
+      "localWeight": 4,
+      "lat": 55.707822094409806,
+      "lng": 37.798406923671386
+    },
+    {
+      "itemId": "clean_girls_sub",
+      "district": "ВАО",
+      "localWeight": 2,
+      "lat": 55.79556871792928,
+      "lng": 37.82368985393188
+    },
+    {
+      "itemId": "оффники_sub",
+      "district": "ЮВАО",
+      "localWeight": 5,
+      "lat": 55.7030352005887,
+      "lng": 37.79160980436469
+    },
+    {
+      "itemId": "оффники_sub",
+      "district": "ВАО",
+      "localWeight": 2,
+      "lat": 55.79787265280647,
+      "lng": 37.82897598360401
+    },
+    {
+      "itemId": "тусовщики_sub",
+      "district": "ЮВАО",
+      "localWeight": 3,
+      "lat": 55.70174993933405,
+      "lng": 37.79590401560384
+    },
+    {
+      "itemId": "тусовщики_sub",
+      "district": "ВАО",
+      "localWeight": 2,
+      "lat": 55.789192533317426,
+      "lng": 37.82771345131624
+    },
+    {
+      "itemId": "панкиэмо_sub",
+      "district": "ЮВАО",
+      "localWeight": 5,
+      "lat": 55.69926955953885,
+      "lng": 37.799986656967405
+    },
+    {
+      "itemId": "панкиэмо_sub",
+      "district": "ВАО",
+      "localWeight": 2,
+      "lat": 55.78955453746725,
+      "lng": 37.83283397108408
+    },
+    {
+      "itemId": "анимешники_sub",
+      "district": "ЮВАО",
+      "localWeight": 5,
+      "lat": 55.69782035778825,
+      "lng": 37.791800388121956
+    },
+    {
+      "itemId": "анимешники_sub",
+      "district": "ВАО",
+      "localWeight": 2,
+      "lat": 55.78792159532078,
+      "lng": 37.83836432213761
+    },
+    {
+      "itemId": "спортивные_фанаты_sub",
+      "district": "ЮВАО",
+      "localWeight": 5,
+      "lat": 55.69483391352366,
+      "lng": 37.795143036370526
+    },
+    {
+      "itemId": "спортивные_фанаты_sub",
+      "district": "ВАО",
+      "localWeight": 2,
+      "lat": 55.782083778132005,
+      "lng": 37.83181769303615
+    },
+    {
+      "itemId": "нефоры_sub",
+      "district": "ЮВАО",
+      "localWeight": 5,
+      "lat": 55.69085515353391,
+      "lng": 37.79778684297765
+    },
+    {
+      "itemId": "нефоры_sub",
+      "district": "ВАО",
+      "localWeight": 2,
+      "lat": 55.779069682737436,
+      "lng": 37.83597293053234
+    },
+    {
+      "itemId": "блогеры_sub",
+      "district": "ЮВАО",
+      "localWeight": 5,
+      "lat": 55.69301769301331,
+      "lng": 37.789759476888825
+    },
+    {
+      "itemId": "блогеры_sub",
+      "district": "ВАО",
+      "localWeight": 2,
+      "lat": 55.77426393534578,
+      "lng": 37.83915979024631
+    },
+    {
+      "itemId": "хиппи_sub",
+      "district": "ЮВАО",
+      "localWeight": 5,
+      "lat": 55.68889481287647,
+      "lng": 37.79151845558013
+    },
+    {
+      "itemId": "хиппи_sub",
+      "district": "ВАО",
+      "localWeight": 2,
+      "lat": 55.774,
+      "lng": 37.83039230484541
+    },
+    {
+      "itemId": "скейтеры_sub",
+      "district": "ЮВАО",
+      "localWeight": 5,
+      "lat": 55.68417007023142,
+      "lng": 37.79222347428196
+    },
+    {
+      "itemId": "скейтеры_sub",
+      "district": "ВАО",
+      "localWeight": 2,
+      "lat": 55.7690201337941,
+      "lng": 37.83163797826517
+    },
+    {
+      "itemId": "альтушки_sub",
+      "district": "ЮВАО",
+      "localWeight": 5,
+      "lat": 55.68953540710228,
+      "lng": 37.78587301417373
+    },
+    {
+      "itemId": "альтушки_sub",
+      "district": "ВАО",
+      "localWeight": 2,
+      "lat": 55.76329024377174,
+      "lng": 37.83099017956142
+    },
+    {
+      "itemId": "стиляги_sub",
+      "district": "ЮВАО",
+      "localWeight": 4,
+      "lat": 55.68505574226028,
+      "lng": 37.78571569423682
+    },
+    {
+      "itemId": "стиляги_sub",
+      "district": "ВАО",
+      "localWeight": 2,
+      "lat": 55.76872368855057,
+      "lng": 37.82410424171991
+    },
+    {
+      "itemId": "геймеры_sub",
+      "district": "ЮВАО",
+      "localWeight": 5,
+      "lat": 55.68047848244888,
+      "lng": 37.78434860351163
+    },
+    {
+      "itemId": "геймеры_sub",
+      "district": "ВАО",
+      "localWeight": 2,
+      "lat": 55.76410818627613,
+      "lng": 37.821857486626
+    },
+    {
+      "itemId": "квадроберыфурри_sub",
+      "district": "ЮВАО",
+      "localWeight": 5,
+      "lat": 55.68803201259604,
+      "lng": 37.78087594377593
+    },
+    {
+      "itemId": "квадроберыфурри_sub",
+      "district": "ВАО",
+      "localWeight": 2,
+      "lat": 55.760135232845165,
+      "lng": 37.817678141717494
+    },
+    {
+      "itemId": "нормисы_sub",
+      "district": "ЮВАО",
+      "localWeight": 4,
+      "lat": 55.684042683461385,
+      "lng": 37.77883207496543
+    },
+    {
+      "itemId": "нормисы_sub",
+      "district": "ВАО",
+      "localWeight": 2,
+      "lat": 55.76872368855057,
+      "lng": 37.81589575828009
+    },
+    {
+      "itemId": "tennis_core_aes",
+      "district": "ВАО",
+      "localWeight": 1,
+      "lat": 55.766632195017394,
+      "lng": 37.81120785635087
+    },
+    {
+      "itemId": "slavic_core_aes",
+      "district": "ВАО",
+      "localWeight": 3,
+      "lat": 55.766275167242625,
+      "lng": 37.80545252716854
+    },
+    {
+      "itemId": "office_core_aes",
+      "district": "ВАО",
+      "localWeight": 4,
+      "lat": 55.774,
+      "lng": 37.80960769515459
+    },
+    {
+      "itemId": "нишевая_эстетика_aes",
+      "district": "ВАО",
+      "localWeight": 4,
+      "lat": 55.775411148276625,
+      "lng": 37.804672167802956
+    },
+    {
+      "itemId": "тусовщики_sub",
+      "district": "ЗАО",
+      "localWeight": 4,
+      "lat": 55.70547848244888,
+      "lng": 37.41165139648837
+    },
+    {
+      "itemId": "стиляги_sub",
+      "district": "ЗАО",
+      "localWeight": 7,
+      "lat": 55.71379180669521,
+      "lng": 37.41171322932238
+    },
+    {
+      "itemId": "нормисы_sub",
+      "district": "ЗАО",
+      "localWeight": 8,
+      "lat": 55.7110472094697,
+      "lng": 37.40816931443502
+    },
+    {
+      "itemId": "оффники_sub",
+      "district": "СВАО",
+      "localWeight": 3,
+      "lat": 55.842,
+      "lng": 37.663856406460546
+    },
+    {
+      "itemId": "панкиэмо_sub",
+      "district": "СВАО",
+      "localWeight": 3,
+      "lat": 55.835338962563405,
+      "lng": 37.66360345475542
+    },
+    {
+      "itemId": "блогеры_sub",
+      "district": "СВАО",
+      "localWeight": 3,
+      "lat": 55.83918837358517,
+      "lng": 37.655206604869406
+    },
+    {
+      "itemId": "хиппи_sub",
+      "district": "СВАО",
+      "localWeight": 3,
+      "lat": 55.8341787067804,
+      "lng": 37.65238467625882
+    },
+    {
+      "itemId": "скейтеры_sub",
+      "district": "СВАО",
+      "localWeight": 3,
+      "lat": 55.8302233834755,
+      "lng": 37.64701915467648
+    },
+    {
+      "itemId": "геймеры_sub",
+      "district": "СВАО",
+      "localWeight": 3,
+      "lat": 55.83918837358517,
+      "lng": 37.64479339513059
+    },
+    {
+      "itemId": "спортивные_фанаты_sub",
+      "district": "СВАО",
+      "localWeight": 3,
+      "lat": 55.838271170050724,
+      "lng": 37.639117236195666
+    },
+    {
+      "itemId": "косплееры_sub",
+      "district": "СЗАО",
+      "localWeight": 4,
+      "lat": 55.82997763534763,
+      "lng": 37.436666842796235
+    },
+    {
+      "itemId": "clean_girls_sub",
+      "district": "СЗАО",
+      "localWeight": 3,
+      "lat": 55.83131370849898,
+      "lng": 37.44131370849898
+    },
+    {
+      "itemId": "оффники_sub",
+      "district": "СЗАО",
+      "localWeight": 5,
+      "lat": 55.83111140466039,
+      "lng": 37.44662939224605
+    },
+    {
+      "itemId": "тусовщики_sub",
+      "district": "СЗАО",
+      "localWeight": 2,
+      "lat": 55.82459220118838,
+      "lng": 37.44108655439013
+    },
+    {
+      "itemId": "усачи_с_кг_sub",
+      "district": "СЗАО",
+      "localWeight": 3,
+      "lat": 55.82312144515226,
+      "lng": 37.44569256448645
+    },
+    {
+      "itemId": "панкиэмо_sub",
+      "district": "СЗАО",
+      "localWeight": 4,
+      "lat": 55.82,
+      "lng": 37.45
+    },
+    {
+      "itemId": "анимешники_sub",
+      "district": "СЗАО",
+      "localWeight": 4,
+      "lat": 55.817658916135805,
+      "lng": 37.44176942336484
+    },
+    {
+      "itemId": "спортивные_фанаты_sub",
+      "district": "СЗАО",
+      "localWeight": 4,
+      "lat": 55.81387706508216,
+      "lng": 37.444782072520184
+    },
+    {
+      "itemId": "нефоры_sub",
+      "district": "СЗАО",
+      "localWeight": 5,
+      "lat": 55.80888859533961,
+      "lng": 37.44662939224605
+    },
+    {
+      "itemId": "блогеры_sub",
+      "district": "СЗАО",
+      "localWeight": 2,
+      "lat": 55.81151471862576,
+      "lng": 37.43848528137424
+    },
+    {
+      "itemId": "хиппи_sub",
+      "district": "СЗАО",
+      "localWeight": 4,
+      "lat": 55.80669648620316,
+      "lng": 37.438889123728316
+    },
+    {
+      "itemId": "скейтеры_sub",
+      "district": "СЗАО",
+      "localWeight": 4,
+      "lat": 55.80152240934977,
+      "lng": 37.4376536686473
+    },
+    {
+      "itemId": "альтушки_sub",
+      "district": "СЗАО",
+      "localWeight": 4,
+      "lat": 55.80823057663516,
+      "lng": 37.432341083864195
+    },
+    {
+      "itemId": "стиляги_sub",
+      "district": "СЗАО",
+      "localWeight": 4,
+      "lat": 55.804,
+      "lng": 37.43
+    },
+    {
+      "itemId": "геймеры_sub",
+      "district": "СЗАО",
+      "localWeight": 4,
+      "lat": 55.80038429439193,
+      "lng": 37.426098193559675
+    },
+    {
+      "itemId": "квадроберыфурри_sub",
+      "district": "СЗАО",
+      "localWeight": 5,
+      "lat": 55.80891344560987,
+      "lng": 37.42540779881162
+    },
+    {
+      "itemId": "нормисы_sub",
+      "district": "СЗАО",
+      "localWeight": 4,
+      "lat": 55.80669648620316,
+      "lng": 37.42111087627168
+    },
+    {
+      "itemId": "dark_academia_aes",
+      "district": "ВАО",
+      "localWeight": 1,
+      "lat": 55.77883710342179,
+      "lng": 37.80003383683457
+    },
+    {
+      "itemId": "усачи_с_кг_sub",
+      "district": "ЮВАО",
+      "localWeight": 2,
+      "lat": 55.68047848244888,
+      "lng": 37.77565139648837
+    },
+    {
+      "itemId": "гики_sub",
+      "district": "ЮВАО",
+      "localWeight": 3,
+      "lat": 55.688791806695214,
+      "lng": 37.775713229322385
+    },
+    {
+      "itemId": "гики_sub",
+      "district": "СЗАО",
+      "localWeight": 2,
+      "lat": 55.80585786437627,
+      "lng": 37.41585786437627
+    },
+    {
+      "itemId": "tennis_core_aes",
+      "district": "ЮВАО",
+      "localWeight": 2,
+      "lat": 55.6860472094697,
+      "lng": 37.772169314435025
+    },
+    {
+      "itemId": "tennis_core_aes",
+      "district": "СЗАО",
+      "localWeight": 2,
+      "lat": 55.813333157203765,
+      "lng": 37.42002236465237
+    },
+    {
+      "itemId": "нишевая_эстетика_aes",
+      "district": "СЗАО",
+      "localWeight": 3,
+      "lat": 55.81387706508216,
+      "lng": 37.415217927479816
+    },
+    {
+      "itemId": "coquette_core_aes",
+      "district": "СЗАО",
+      "localWeight": 2,
+      "lat": 55.816098193559675,
+      "lng": 37.41038429439193
+    },
+    {
+      "itemId": "dark_academia_aes",
+      "district": "ЮВАО",
+      "localWeight": 2,
+      "lat": 55.68417007023142,
+      "lng": 37.76777652571804
+    },
+    {
+      "itemId": "dark_academia_aes",
+      "district": "СЗАО",
+      "localWeight": 1,
+      "lat": 55.82,
+      "lng": 37.418
+    },
+    {
+      "itemId": "fisherman_core_aes",
+      "district": "ЦАО",
+      "localWeight": 7,
+      "lat": 55.77399263990709,
+      "lng": 37.60899169973996
+    },
+    {
+      "itemId": "fisherman_core_aes",
+      "district": "ЮВАО",
+      "localWeight": 2,
+      "lat": 55.69167110965736,
+      "lng": 37.7713611583149
+    },
+    {
+      "itemId": "fisherman_core_aes",
+      "district": "СЗАО",
+      "localWeight": 1,
+      "lat": 55.82312144515226,
+      "lng": 37.41430743551355
+    },
+    {
+      "itemId": "barbie_aes",
+      "district": "ЮВАО",
+      "localWeight": 2,
+      "lat": 55.69069025735108,
+      "lng": 37.766987364148235
+    },
+    {
+      "itemId": "barbie_aes",
+      "district": "СЗАО",
+      "localWeight": 2,
+      "lat": 55.8276536686473,
+      "lng": 37.41152240934977
+    },
+    {
+      "itemId": "y2k_aes",
+      "district": "СЗАО",
+      "localWeight": 3,
+      "lat": 55.826666842796236,
+      "lng": 37.42002236465237
+    },
+    {
+      "itemId": "усачи_с_кг_sub",
+      "district": "ЮЗАО",
+      "localWeight": 1,
+      "lat": 55.65404693411826,
+      "lng": 37.53452026084708
+    },
+    {
+      "itemId": "indie_sleaze_aes",
+      "district": "ЮЗАО",
+      "localWeight": 3,
+      "lat": 55.6578220944098,
+      "lng": 37.53159307632861
+    },
+    {
+      "itemId": "ваби_саби_aes",
+      "district": "ЮЗАО",
+      "localWeight": 2,
+      "lat": 55.656251284085855,
+      "lng": 37.53975688293155
+    },
+    {
+      "itemId": "indie_sleaze_aes",
+      "district": "ЗАО",
+      "localWeight": 2,
+      "lat": 55.709170070231416,
+      "lng": 37.40377652571804
+    },
+    {
+      "itemId": "indie_sleaze_aes",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.622,
+      "lng": 37.68
+    },
+    {
+      "itemId": "indie_sleaze_aes",
+      "district": "ЮВАО",
+      "localWeight": 2,
+      "lat": 55.69085515353391,
+      "lng": 37.76221315702235
+    },
+    {
+      "itemId": "office_core_aes",
+      "district": "ЮАО",
+      "localWeight": 6,
+      "lat": 55.62581248678048,
+      "lng": 37.6824423885475
+    },
+    {
+      "itemId": "y2k_aes",
+      "district": "ЮАО",
+      "localWeight": 3,
+      "lat": 55.6290679278411,
+      "lng": 37.6860344119719
+    },
+    {
+      "itemId": "нишевая_эстетика_aes",
+      "district": "ЮАО",
+      "localWeight": 3,
+      "lat": 55.62075398668353,
+      "lng": 37.685324638054404
+    },
+    {
+      "itemId": "гики_sub",
+      "district": "ЗАО",
+      "localWeight": 5,
+      "lat": 55.716671109657355,
+      "lng": 37.4073611583149
+    },
+    {
+      "itemId": "clowncore_aes",
+      "district": "ЦАО",
+      "localWeight": 3,
+      "lat": 55.767313915683374,
+      "lng": 37.613919209317906
+    },
+    {
+      "itemId": "model_off_duty_минимализм_90-х_aes",
+      "district": "ЮАО",
+      "localWeight": 3,
+      "lat": 55.623086869772266,
+      "lng": 37.6892050985635
+    },
+    {
+      "itemId": "dark_academia_aes",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.624410431872015,
+      "lng": 37.693868650015844
+    },
+    {
+      "itemId": "nostalgia_core_aes",
+      "district": "ВАО",
+      "localWeight": 1,
+      "lat": 55.782083778132005,
+      "lng": 37.80818230696385
+    },
+    {
+      "itemId": "y2k_aes",
+      "district": "ВАО",
+      "localWeight": 2,
+      "lat": 55.786337276256624,
+      "lng": 37.805308542289914
+    },
+    {
+      "itemId": "усачи_с_кг_sub",
+      "district": "ЗАО",
+      "localWeight": 1,
+      "lat": 55.71569025735108,
+      "lng": 37.40298736414823
+    },
+    {
+      "itemId": "усачи_с_кг_sub",
+      "district": "ВАО",
+      "localWeight": 1,
+      "lat": 55.791943171834056,
+      "lng": 37.8039575361449
+    },
+    {
+      "itemId": "гики_sub",
+      "district": "ВАО",
+      "localWeight": 1,
+      "lat": 55.789192533317426,
+      "lng": 37.81228654868376
+    },
+    {
+      "itemId": "бохо_aes",
+      "district": "ВАО",
+      "localWeight": 1,
+      "lat": 55.79429812224517,
+      "lng": 37.812819213116796
+    },
+    {
+      "itemId": "model_off_duty_минимализм_90-х_aes",
+      "district": "ВАО",
+      "localWeight": 1,
+      "lat": 55.7994608974116,
+      "lng": 37.815387682585154
+    },
+    {
+      "itemId": "косплееры_sub",
+      "district": "ЮАО",
+      "localWeight": 3,
+      "lat": 55.617274704931596,
+      "lng": 37.68954351445528
+    },
+    {
+      "itemId": "clean_girls_sub",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.6176435170962,
+      "lng": 37.69405619601457
+    },
+    {
+      "itemId": "геймеры_sub",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.61676033756817,
+      "lng": 37.69882280095959
+    },
+    {
+      "itemId": "оффники_sub",
+      "district": "ЮАО",
+      "localWeight": 1,
+      "lat": 55.612284693309974,
+      "lng": 37.691780499839965
+    },
+    {
+      "itemId": "панкиэмо_sub",
+      "district": "ЮАО",
+      "localWeight": 3,
+      "lat": 55.61061284373904,
+      "lng": 37.69598825889681
+    },
+    {
+      "itemId": "анимешники_sub",
+      "district": "ЮАО",
+      "localWeight": 3,
+      "lat": 55.60770633149203,
+      "lng": 37.69986804179519
+    },
+    {
+      "itemId": "спортивные_фанаты_sub",
+      "district": "ЮАО",
+      "localWeight": 1,
+      "lat": 55.60682022197364,
+      "lng": 37.69157104194544
+    },
+    {
+      "itemId": "нефоры_sub",
+      "district": "ЮАО",
+      "localWeight": 3,
+      "lat": 55.60345490180526,
+      "lng": 37.694600057863624
+    },
+    {
+      "itemId": "блогеры_sub",
+      "district": "ЮАО",
+      "localWeight": 1,
+      "lat": 55.59912864899997,
+      "lng": 37.69678730852264
+    },
+    {
+      "itemId": "хиппи_sub",
+      "district": "ЮАО",
+      "localWeight": 3,
+      "lat": 55.60201609159801,
+      "lng": 37.688958638659344
+    },
+    {
+      "itemId": "скейтеры_sub",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.59765617312285,
+      "lng": 37.69017987907723
+    },
+    {
+      "itemId": "альтушки_sub",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.592808607860256,
+      "lng": 37.69022037358894
+    },
+    {
+      "itemId": "стиляги_sub",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.598869970586776,
+      "lng": 37.68448580486209
+    },
+    {
+      "itemId": "стиляги_sub",
+      "district": "СВАО",
+      "localWeight": 2,
+      "lat": 55.84,
+      "lng": 37.63267949192431
+    },
+    {
+      "itemId": "гики_sub",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.594420873217956,
+      "lng": 37.68364565614245
+    },
+    {
+      "itemId": "гики_sub",
+      "district": "СВАО",
+      "localWeight": 2,
+      "lat": 55.847329748792525,
+      "lng": 37.638300865053814
+    },
+    {
+      "itemId": "квадроберыфурри_sub",
+      "district": "ЮАО",
+      "localWeight": 3,
+      "lat": 55.59005868397632,
+      "lng": 37.68153098505673
+    },
+    {
+      "itemId": "нормисы_sub",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.598035210385795,
+      "lng": 37.67908140896596
+    },
+    {
+      "itemId": "barbie_aes",
+      "district": "ЗАО",
+      "localWeight": 2,
+      "lat": 55.71585515353391,
+      "lng": 37.39821315702235
+    },
+    {
+      "itemId": "mediaevalcastle_core_aes",
+      "district": "СЗАО",
+      "localWeight": 1,
+      "lat": 55.83131370849898,
+      "lng": 37.41868629150102
+    },
+    {
+      "itemId": "tradwife_core_aes",
+      "district": "СЗАО",
+      "localWeight": 1,
+      "lat": 55.83662939224605,
+      "lng": 37.41888859533961
+    },
+    {
+      "itemId": "hopedream_core_aes",
+      "district": "СЗАО",
+      "localWeight": 1,
+      "lat": 55.83108655439013,
+      "lng": 37.42540779881162
+    },
+    {
+      "itemId": "cottage_core_aes",
+      "district": "СЗАО",
+      "localWeight": 1,
+      "lat": 55.83569256448645,
+      "lng": 37.42687855484774
+    },
+    {
+      "itemId": "ваби_саби_aes",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.594420873217956,
+      "lng": 37.67635434385755
+    },
+    {
+      "itemId": "cottage_core_aes",
+      "district": "ЮАО",
+      "localWeight": 3,
+      "lat": 55.59144995097796,
+      "lng": 37.672523658563186
+    },
+    {
+      "itemId": "clowncore_aes",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.599685164716156,
+      "lng": 37.67386777584663
+    },
+    {
+      "itemId": "cottage_core_aes",
+      "district": "ЗАО",
+      "localWeight": 2,
+      "lat": 55.721125435142746,
+      "lng": 37.40464272272211
+    },
+    {
+      "itemId": "slavic_core_aes",
+      "district": "ЗАО",
+      "localWeight": 2,
+      "lat": 55.72209381038433,
+      "lng": 37.400266149170726
+    },
+    {
+      "itemId": "tennis_core_aes",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.59765617312285,
+      "lng": 37.66982012092277
+    },
+    {
+      "itemId": "fisherman_core_aes",
+      "district": "ЗАО",
+      "localWeight": 1,
+      "lat": 55.72426955953885,
+      "lng": 37.39601334303259
+    },
+    {
+      "itemId": "fisherman_core_aes",
+      "district": "ЮЗАО",
+      "localWeight": 2,
+      "lat": 55.66023476834494,
+      "lng": 37.53770164576354
+    },
+    {
+      "itemId": "fisherman_core_aes",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.59669348599669,
+      "lng": 37.66506893556776
+    },
+    {
+      "itemId": "ваби_саби_aes",
+      "district": "ЗАО",
+      "localWeight": 1,
+      "lat": 55.72631245450054,
+      "lng": 37.40407198829712
+    },
+    {
+      "itemId": "ваби_саби_aes",
+      "district": "ЮВАО",
+      "localWeight": 1,
+      "lat": 55.69612543514275,
+      "lng": 37.76864272272211
+    },
+    {
+      "itemId": "fairycore_aes",
+      "district": "ЗАО",
+      "localWeight": 1,
+      "lat": 55.729046934118266,
+      "lng": 37.40052026084708
+    },
+    {
+      "itemId": "fairycore_aes",
+      "district": "ЮЗАО",
+      "localWeight": 1,
+      "lat": 55.66489544365488,
+      "lng": 37.53665362377555
+    },
+    {
+      "itemId": "fairycore_aes",
+      "district": "ЮАО",
+      "localWeight": 1,
+      "lat": 55.60347718939998,
+      "lng": 37.66992761488642
+    },
+    {
+      "itemId": "fairycore_aes",
+      "district": "ЮВАО",
+      "localWeight": 1,
+      "lat": 55.69709381038433,
+      "lng": 37.76426614917073
+    },
+    {
+      "itemId": "tradwife_core_aes",
+      "district": "ЗАО",
+      "localWeight": 1,
+      "lat": 55.732822094409805,
+      "lng": 37.39759307632861
+    },
+    {
+      "itemId": "tradwife_core_aes",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.60345490180526,
+      "lng": 37.665399942136375
+    },
+    {
+      "itemId": "tradwife_core_aes",
+      "district": "ЮВАО",
+      "localWeight": 1,
+      "lat": 55.69926955953885,
+      "lng": 37.7600133430326
+    },
+    {
+      "itemId": "бохо_aes",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.60470036995606,
+      "lng": 37.66071493009094
+    },
+    {
+      "itemId": "бохо_aes",
+      "district": "ЮВАО",
+      "localWeight": 1,
+      "lat": 55.70131245450054,
+      "lng": 37.76807198829712
+    },
+    {
+      "itemId": "cowboycore_aes",
+      "district": "ЗАО",
+      "localWeight": 1,
+      "lat": 55.73125128408586,
+      "lng": 37.40575688293155
+    },
+    {
+      "itemId": "cowboycore_aes",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.608623798895216,
+      "lng": 37.66807917492288
+    },
+    {
+      "itemId": "cowboycore_aes",
+      "district": "ЮВАО",
+      "localWeight": 1,
+      "lat": 55.70404693411827,
+      "lng": 37.764520260847085
+    },
+    {
+      "itemId": "hopedream_core_aes",
+      "district": "ЗАО",
+      "localWeight": 1,
+      "lat": 55.735234768344945,
+      "lng": 37.40370164576354
+    },
+    {
+      "itemId": "hopedream_core_aes",
+      "district": "ЮЗАО",
+      "localWeight": 1,
+      "lat": 55.66000797381468,
+      "lng": 37.543378787110754
+    },
+    {
+      "itemId": "hopedream_core_aes",
+      "district": "ЮАО",
+      "localWeight": 1,
+      "lat": 55.61061284373904,
+      "lng": 37.66401174110319
+    },
+    {
+      "itemId": "hopedream_core_aes",
+      "district": "ЮВАО",
+      "localWeight": 1,
+      "lat": 55.707822094409806,
+      "lng": 37.761593076328616
+    },
+    {
+      "itemId": "ballet_core_aes",
+      "district": "ЮАО",
+      "localWeight": 1,
+      "lat": 55.61380782218329,
+      "lng": 37.66036583360006
+    },
+    {
+      "itemId": "slavic_core_aes",
+      "district": "ЮАО",
+      "localWeight": 3,
+      "lat": 55.6140562025409,
+      "lng": 37.668706319424246
+    },
+    {
+      "itemId": "mermaid_core_aes",
+      "district": "ЦАО",
+      "localWeight": 1,
+      "lat": 55.771637143070095,
+      "lng": 37.61502296258763
+    },
+    {
+      "itemId": "mermaid_core_aes",
+      "district": "ЗАО",
+      "localWeight": 1,
+      "lat": 55.73989544365488,
+      "lng": 37.40265362377555
+    },
+    {
+      "itemId": "mermaid_core_aes",
+      "district": "ЮЗАО",
+      "localWeight": 1,
+      "lat": 55.66448717179989,
+      "lng": 37.543208692817984
+    },
+    {
+      "itemId": "mermaid_core_aes",
+      "district": "ЮАО",
+      "localWeight": 1,
+      "lat": 55.6176435170962,
+      "lng": 37.66594380398543
+    },
+    {
+      "itemId": "mermaid_core_aes",
+      "district": "ЮВАО",
+      "localWeight": 1,
+      "lat": 55.70625128408586,
+      "lng": 37.76975688293155
+    },
+    {
+      "itemId": "clowncore_aes",
+      "district": "ЗАО",
+      "localWeight": 1,
+      "lat": 55.73500797381468,
+      "lng": 37.409378787110754
+    },
+    {
+      "itemId": "clowncore_aes",
+      "district": "ЮЗАО",
+      "localWeight": 1,
+      "lat": 55.669152011998165,
+      "lng": 37.54423801801269
+    },
+    {
+      "itemId": "clowncore_aes",
+      "district": "ЮВАО",
+      "localWeight": 1,
+      "lat": 55.71023476834495,
+      "lng": 37.767701645763545
+    },
+    {
+      "itemId": "mediaevalcastle_core_aes",
+      "district": "ЗАО",
+      "localWeight": 1,
+      "lat": 55.739487171799894,
+      "lng": 37.409208692817984
+    },
+    {
+      "itemId": "mediaevalcastle_core_aes",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.62212450821933,
+      "lng": 37.664094142574534
+    },
+    {
+      "itemId": "mediaevalcastle_core_aes",
+      "district": "ЮВАО",
+      "localWeight": 1,
+      "lat": 55.71489544365488,
+      "lng": 37.766653623775554
+    },
+    {
+      "itemId": "model_off_duty_минимализм_90-х_aes",
+      "district": "ЗАО",
+      "localWeight": 1,
+      "lat": 55.74415201199817,
+      "lng": 37.41023801801269
+    },
+    {
+      "itemId": "model_off_duty_минимализм_90-х_aes",
+      "district": "ЮВАО",
+      "localWeight": 1,
+      "lat": 55.71000797381468,
+      "lng": 37.77337878711076
+    },
+    {
+      "itemId": "underconcumption_core_aes",
+      "district": "ЗАО",
+      "localWeight": 1,
+      "lat": 55.736872120416905,
+      "lng": 37.41425278598717
+    },
+    {
+      "itemId": "underconcumption_core_aes",
+      "district": "ЮЗАО",
+      "localWeight": 1,
+      "lat": 55.6618721204169,
+      "lng": 37.548252785987174
+    },
+    {
+      "itemId": "underconcumption_core_aes",
+      "district": "ЮАО",
+      "localWeight": 1,
+      "lat": 55.61864625912321,
+      "lng": 37.671678809990496
+    },
+    {
+      "itemId": "underconcumption_core_aes",
+      "district": "ЮВАО",
+      "localWeight": 1,
+      "lat": 55.714487171799895,
+      "lng": 37.77320869281799
+    },
+    {
+      "itemId": "barbie_aes",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.623086869772266,
+      "lng": 37.6707949014365
+    },
+    {
+      "itemId": "indie_kidkidcore_aes",
+      "district": "ЮАО",
+      "localWeight": 1,
+      "lat": 55.62792331113922,
+      "lng": 37.67112560324266
+    },
+    {
+      "itemId": "indie_kidkidcore_aes",
+      "district": "ЮВАО",
+      "localWeight": 1,
+      "lat": 55.71915201199817,
+      "lng": 37.774238018012696
+    },
+    {
+      "itemId": "nostalgia_core_aes",
+      "district": "ЮАО",
+      "localWeight": 1,
+      "lat": 55.62144075670466,
+      "lng": 37.67637935281686
+    },
+    {
+      "itemId": "nostalgia_core_aes",
+      "district": "ЮВАО",
+      "localWeight": 1,
+      "lat": 55.711872120416906,
+      "lng": 37.77825278598718
+    },
+    {
+      "itemId": "coquette_core_aes",
+      "district": "ЮАО",
+      "localWeight": 2,
+      "lat": 55.62581248678048,
+      "lng": 37.6775576114525
+    },
+    {
+      "itemId": "mediaevalcastle_core_aes",
+      "district": "СВАО",
+      "localWeight": 1,
+      "lat": 55.85119568149739,
+      "lng": 37.6340447392451
+    },
+    {
+      "itemId": "office_core_aes",
+      "district": "СВАО",
+      "localWeight": 1,
+      "lat": 55.85730682048733,
+      "lng": 37.631382525027114
+    },
+    {
+      "itemId": "y2k_aes",
+      "district": "СВАО",
+      "localWeight": 1,
+      "lat": 55.857481877622305,
+      "lng": 37.64061802221038
+    },
+    {
+      "itemId": "нишевая_эстетика_aes",
+      "district": "СВАО",
+      "localWeight": 1,
+      "lat": 55.863219820389055,
+      "lng": 37.64098687907098
+    },
+    {
+      "itemId": "нишевая_эстетика_aes",
+      "district": "САО",
+      "localWeight": 1,
+      "lat": 55.85931851652578,
+      "lng": 37.51482361909795
+    },
+    {
+      "itemId": "тусовщики_sub",
+      "district": "СВАО",
+      "localWeight": 1,
+      "lat": 55.869111456115725,
+      "lng": 37.64410489651178
+    }
+  ],
+  "iconMap": {
+    "ballet_core_aes": "ballet_core_aes.png",
+    "barbie_aes": "barbie_aes.png",
+    "clean_girls_sub": "clean_girls_sub.png",
+    "clowncore_aes": "clowncore_aes.png",
+    "coquette_core_aes": "coquette_core_aes.png",
+    "cottage_core_aes": "cottage_core_aes.png",
+    "cowboycore_aes": "cowboycore_aes.png",
+    "dark_academia_aes": "dark_academia_aes.png",
+    "fairycore_aes": "fairycore_aes.png",
+    "fisherman_core_aes": "fisherman_core_aes.png",
+    "hopedream_core_aes": "hopedream_core_aes.png",
+    "indie_kidkidcore_aes": "indie_kidkidcore_aes.png",
+    "indie_sleaze_aes": "indie_sleaze_aes.png",
+    "mediaevalcastle_core_aes": "mediaevalcastle_core_aes.png",
+    "mermaid_core_aes": "mermaid_core_aes.png",
+    "model_off_duty_минимализм_90-х_aes": "model_off_duty_минимализм_90-х_aes.png",
+    "nostalgia_core_aes": "nostalgia_core_aes.png",
+    "office_core_aes": "office_core_aes.png",
+    "slavic_core_aes": "slavic_core_aes.png",
+    "tennis_core_aes": "tennis_core_aes.png",
+    "tradwife_core_aes": "tradwife_core_aes.png",
+    "underconcumption_core_aes": "underconcumption_core_aes.png",
+    "y2k_aes": "y2k_aes.png",
+    "альтушки_sub": "альтушки_sub.png",
+    "анимешники_sub": "анимешники_sub.png",
+    "блогеры_sub": "блогеры_sub.png",
+    "бохо_aes": "бохо_aes.png",
+    "ваби_саби_aes": "ваби_саби_aes.png",
+    "геймеры_sub": "геймеры_sub.png",
+    "гики_sub": "гики_sub.png",
+    "квадроберыфурри_sub": "квадроберыфурри_sub.png",
+    "косплееры_sub": "косплееры_sub.png",
+    "нефоры_sub": "нефоры_sub.png",
+    "нишевая_эстетика_aes": "нишевая_эстетика_aes.png",
+    "нормисы_sub": "нормисы_sub.png",
+    "оффники_sub": "оффники_sub.png",
+    "панкиэмо_sub": "панкиэмо_sub.png",
+    "скейтеры_sub": "скейтеры_sub.png",
+    "спортивные_фанаты_sub": "спортивные_фанаты_sub.png",
+    "стиляги_sub": "стиляги_sub.png",
+    "тусовщики_sub": "тусовщики_sub.png",
+    "усачи_sub": "усачи_sub.png",
+    "хиппи_sub": "хиппи_sub.png"
+  }
+}

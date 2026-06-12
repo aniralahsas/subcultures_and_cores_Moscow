@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Интерактивная карта эстетик и субкультур Москвы по социологическому опросу, май 2026" />
+  <meta name="theme-color" content="#1a0089" />
+  <title>Эстетики и субкультуры на карте Москвы</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header__text">
+      <h1>Эстетики и субкультуры на карте Москвы</h1>
+      <p class="header__source" id="source-label"></p>
+    </div>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <button class="sidebar__toggle" id="sidebar-toggle" aria-label="Панель">☰</button>
+    <div class="sidebar__inner">
+      <label class="search swatch-field">
+        <span class="sr-only">Поиск</span>
+        <input type="search" id="search" placeholder="Поиск…" autocomplete="off" />
+      </label>
+
+      <div class="filters">
+        <p class="filters__title">Категории</p>
+        <label class="checkbox"><input type="checkbox" id="filter-aesthetic" checked /> <span class="legend__dot legend__dot--aesthetic"></span> Эстетики</label>
+        <label class="checkbox"><input type="checkbox" id="filter-subculture" checked /> <span class="legend__dot legend__dot--subculture"></span> Субкультуры</label>
+      </div>
+
+      <div class="filters">
+        <p class="filters__title">Мин. наблюдений: <strong id="weight-value">1</strong></p>
+        <input type="range" id="weight-slider" min="1" max="10" value="1" />
+      </div>
+
+      <ul class="item-list" id="item-list"></ul>
+
+      <div class="legend-swatch legend-swatch--aesthetic">
+        <div class="legend-swatch__inner">
+          <div class="legend-swatch__name">Эстетики</div>
+          <div class="legend-swatch__meta">
+            <span class="legend-swatch__line">June Bud</span>
+            <span class="legend-swatch__line">#B7CF4F</span>
+          </div>
+        </div>
+      </div>
+      <div class="legend-swatch legend-swatch--subculture">
+        <div class="legend-swatch__inner">
+          <div class="legend-swatch__name">Субкультуры</div>
+          <div class="legend-swatch__meta">
+            <span class="legend-swatch__line">Portland Orange</span>
+            <span class="legend-swatch__line">#FF5E33</span>
+          </div>
+        </div>
+      </div>
+      <p class="district-counts-hint">В округе: <span class="district-counts-hint__aes">эстетики</span> · <span class="district-counts-hint__sub">субкультуры</span></p>
+    </div>
+  </aside>
+
+  <main class="map-wrap">
+    <div id="map"></div>
+  </main>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal__backdrop" id="modal-backdrop"></div>
+    <div class="modal__panel swatch-card" id="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal__close" id="modal-close" aria-label="Закрыть">×</button>
+      <div class="swatch-card__inner">
+        <div class="swatch-card__main">
+          <p class="modal__category" id="modal-category"></p>
+          <h2 id="modal-title"></h2>
+          <p class="modal__desc" id="modal-desc"></p>
+          <p class="modal__districts-title">Районы присутствия</p>
+          <ul class="modal__districts" id="modal-districts"></ul>
+        </div>
+        <div class="swatch-card__data">
+          <div class="swatch-card__row"><span class="swatch-card__label">Приверженцы</span><span class="swatch-card__value" id="modal-weight"></span></div>
+          <div class="swatch-card__row"><span class="swatch-card__label">Район</span><span class="swatch-card__value" id="modal-district"></span></div>
+          <div class="swatch-card__row"><span class="swatch-card__label">Наблюдали</span><span class="swatch-card__value" id="modal-local"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="district-panel swatch-card" id="district-panel" hidden>
+    <button class="district-panel__close" id="district-panel-close">×</button>
+    <div class="swatch-card__inner district-panel__inner">
+      <h3 id="district-panel-title"></h3>
+      <ul id="district-panel-list"></ul>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
