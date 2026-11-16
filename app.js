@@ -29,7 +29,7 @@
 
 
 L.tileLayer(
-  "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key=https://basemaps.cartocdn.com/gl/voyager-gl-style/style.json?key=cb1_5a69_1_aa6a4aff8bdab77b197177a2",
+  "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key=cb1_5a69_1_aa6a4aff8bdab77b197177a2",
   {
     attribution:
       '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · &copy; <a href="https://carto.com/">CARTO</a>',
