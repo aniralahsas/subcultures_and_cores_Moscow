@@ -27,12 +27,17 @@
   const map = L.map("map", { zoomControl: false }).setView([55.75, 37.62], 10);
   L.control.zoom({ position: "bottomright" }).addTo(map);
 
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
+
+L.tileLayer(
+  "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key=https://basemaps.cartocdn.com/gl/voyager-gl-style/style.json?key=cb1_5a69_1_aa6a4aff8bdab77b197177a2",
+  {
     attribution:
-      '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> · <a href="https://carto.com/">CARTO</a>',
+      '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · &copy; <a href="https://carto.com/">CARTO</a>',
     maxZoom: 19,
     subdomains: "abcd",
-  }).addTo(map);
+  }
+).addTo(map);
+
 
   const clusterGroup = L.markerClusterGroup({
     maxClusterRadius: 50,
