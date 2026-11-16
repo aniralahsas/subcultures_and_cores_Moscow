@@ -28,16 +28,15 @@
   L.control.zoom({ position: "bottomright" }).addTo(map);
 
 
+
 L.tileLayer(
-  "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key=cb1_5a69_1_aa6a4aff8bdab77b197177a2",
+  "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
   {
     attribution:
-      '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · &copy; <a href="https://carto.com/">CARTO</a>',
+      '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
     maxZoom: 19,
-    subdomains: "abcd",
   }
 ).addTo(map);
-
 
   const clusterGroup = L.markerClusterGroup({
     maxClusterRadius: 50,
